@@ -1,0 +1,13 @@
+Experiment_ID,Description,MAE,RMSE,Avg_Execution_Time_sec,Mean_Estimated_Count
+E01,"Faz 3 Başlangıç Konfigürasyonu: Orijinal Yoğunluk, 3x3 Gaussian Filtreleme, Sabit Otsu Eşikleme, 3x3 Erozyon",5.5000,6.6408,0.0532,18.30
+E02,"Filtreleme Optimizasyonu: Orijinal Yoğunluk, 5x5 Genişletilmiş Gaussian Filtreleme, Sabit Otsu Eşikleme, 3x3 Erozyon",5.1000,6.5345,0.0727,19.50
+E03,"Gürültü Giderme: Orijinal Yoğunluk, 3x3 Medyan Filtreleme, Sabit Otsu Eşikleme, 3x3 Erozyon",4.4000,6.1806,0.0753,19.60
+E04,"Kenar Belirginleştirme: Orijinal Yoğunluk, 3x3 Gaussian ve Unsharp Masking Keskinleştirme, Sabit Otsu Eşikleme, 3x3 Erozyon",5.5000,6.6408,0.0717,18.30
+E05,"Dinamik Aralık Genişletme: Kontrast Germe Ön İşleme, 3x3 Gaussian Filtreleme, Sabit Otsu Eşikleme, 3x3 Erozyon",3.7000,4.0125,0.0869,19.50
+E06,"Global Histogram Düzenleme: Histogram Eşitleme Ön İşleme, 3x3 Gaussian Filtreleme, Sabit Otsu Eşikleme, 3x3 Erozyon",36.7000,57.7261,0.0584,58.90
+E07,"Lokal Kontrast Optimizasyonu: CLAHE Ön İşleme, 3x3 Gaussian Filtreleme, Sabit Otsu Eşikleme, 3x3 Erozyon",4.7000,5.4863,0.0774,24.70
+E08,"Çoklu Seviye Segmentasyon: Orijinal Yoğunluk, 3x3 Gaussian Filtreleme, Multi-Otsu Eşikleme, 3x3 Erozyon",19.1000,19.2328,0.1886,3.10
+E09,"Adaptif Bölgesel Eşikleme: Orijinal Yoğunluk, 3x3 Gaussian Filtreleme, Adaptif Eşikleme, 3x3 Erozyon",13.4000,13.9571,0.1178,8.80
+E10,"Nesne İnceleme ve Temizleme: Orijinal Yoğunluk, 3x3 Gaussian Filtreleme, Sabit Otsu Eşikleme, 3x3 Açma (Opening)",10.2000,11.1355,0.0616,27.80
+E11,"Agresif Erozyon Uygulaması: Orijinal Yoğunluk, 3x3 Gaussian Filtreleme, Sabit Otsu Eşikleme, 5x5 Erozyon",9.2000,10.0200,0.0451,13.00
+E12,"Gelişmiş Hücre Ayrıştırma: Orijinal Yoğunluk, 3x3 Gaussian Filtreleme, Sabit Otsu Eşikleme, Distance Transform Watershed Ayırma",10.7000,11.3181,0.2101,28.70

@@ -1,0 +1,31 @@
+{
+    "project": "Fluo-N2DH-GOWT1 Cell Counting",
+    "selected_experiment_id": "E07",
+    "description": "Lokal Kontrast Optimizasyonu: CLAHE Ön İşleme, 3x3 Gaussian Filtreleme, Sabit Otsu Eşikleme, 3x3 Erozyon",
+    "pipeline_steps": {
+        "1_intensity_transform": {
+            "mode": "clahe"
+        },
+        "2_spatial_filtering": {
+            "type": "gaussian",
+            "kernel_size": 3
+        },
+        "3_segmentation": {
+            "type": "otsu"
+        },
+        "4_morphology": {
+            "operation": "erosion",
+            "kernel_size": 3,
+            "shape_type": "rect"
+        },
+        "5_post_processing": {
+            "connectivity": "8-connected",
+            "min_area_threshold": 25
+        }
+    },
+    "baseline_config": {
+        "method": "raw_otsu_connected_components",
+        "connectivity": "8-connected",
+        "min_area_threshold": 25
+    }
+}

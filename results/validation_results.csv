@@ -1,0 +1,4 @@
+Pipeline,Experiment_ID,Description,Validation MAE,Validation RMSE,Ortalama süre,Seçim
+Pipeline C (E07),E07,"Lokal Kontrast Optimizasyonu: CLAHE Ön İşleme, 3x3 Gaussian Filtreleme, Sabit Otsu Eşikleme, 3x3 Erozyon",1.2,1.4142,0.0549,Seçildi
+Pipeline A (E05),E05,"Dinamik Aralık Genişletme: Kontrast Germe Ön İşleme, 3x3 Gaussian Filtreleme, Sabit Otsu Eşikleme, 3x3 Erozyon",3.2,3.4059,0.0547,Elenen
+Pipeline B (E03),E03,"Gürültü Giderme: Orijinal Yoğunluk, 3x3 Medyan Filtreleme, Sabit Otsu Eşikleme, 3x3 Erozyon",10.0,10.6771,0.0482,Elenen
