@@ -1,0 +1,206 @@
+{
+    "E01": {
+        "description": "Faz 3 Başlangıç Konfigürasyonu: Orijinal Yoğunluk, 3x3 Gaussian Filtreleme, Sabit Otsu Eşikleme, 3x3 Erozyon",
+        "preprocessing": {
+            "mode": "original"
+        },
+        "filtering": {
+            "type": "gaussian",
+            "kernel_size": 3
+        },
+        "segmentation": {
+            "type": "otsu"
+        },
+        "morphology": {
+            "operation": "erosion",
+            "kernel_size": 3
+        }
+    },
+    "E02": {
+        "description": "Filtreleme Optimizasyonu: Orijinal Yoğunluk, 5x5 Genişletilmiş Gaussian Filtreleme, Sabit Otsu Eşikleme, 3x3 Erozyon",
+        "preprocessing": {
+            "mode": "original"
+        },
+        "filtering": {
+            "type": "gaussian",
+            "kernel_size": 5
+        },
+        "segmentation": {
+            "type": "otsu"
+        },
+        "morphology": {
+            "operation": "erosion",
+            "kernel_size": 3
+        }
+    },
+    "E03": {
+        "description": "Gürültü Giderme: Orijinal Yoğunluk, 3x3 Medyan Filtreleme, Sabit Otsu Eşikleme, 3x3 Erozyon",
+        "preprocessing": {
+            "mode": "original"
+        },
+        "filtering": {
+            "type": "median",
+            "kernel_size": 3
+        },
+        "segmentation": {
+            "type": "otsu"
+        },
+        "morphology": {
+            "operation": "erosion",
+            "kernel_size": 3
+        }
+    },
+    "E04": {
+        "description": "Kenar Belirginleştirme: Orijinal Yoğunluk, 3x3 Gaussian ve Unsharp Masking Keskinleştirme, Sabit Otsu Eşikleme, 3x3 Erozyon",
+        "preprocessing": {
+            "mode": "original"
+        },
+        "filtering": {
+            "type": "gaussian",
+            "kernel_size": 3,
+            "sharpening": "unsharp"
+        },
+        "segmentation": {
+            "type": "otsu"
+        },
+        "morphology": {
+            "operation": "erosion",
+            "kernel_size": 3
+        }
+    },
+    "E05": {
+        "description": "Dinamik Aralık Genişletme: Kontrast Germe Ön İşleme, 3x3 Gaussian Filtreleme, Sabit Otsu Eşikleme, 3x3 Erozyon",
+        "preprocessing": {
+            "mode": "contrast_stretching"
+        },
+        "filtering": {
+            "type": "gaussian",
+            "kernel_size": 3
+        },
+        "segmentation": {
+            "type": "otsu"
+        },
+        "morphology": {
+            "operation": "erosion",
+            "kernel_size": 3
+        }
+    },
+    "E06": {
+        "description": "Global Histogram Düzenleme: Histogram Eşitleme Ön İşleme, 3x3 Gaussian Filtreleme, Sabit Otsu Eşikleme, 3x3 Erozyon",
+        "preprocessing": {
+            "mode": "hist_equalization"
+        },
+        "filtering": {
+            "type": "gaussian",
+            "kernel_size": 3
+        },
+        "segmentation": {
+            "type": "otsu"
+        },
+        "morphology": {
+            "operation": "erosion",
+            "kernel_size": 3
+        }
+    },
+    "E07": {
+        "description": "Lokal Kontrast Optimizasyonu: CLAHE Ön İşleme, 3x3 Gaussian Filtreleme, Sabit Otsu Eşikleme, 3x3 Erozyon",
+        "preprocessing": {
+            "mode": "clahe"
+        },
+        "filtering": {
+            "type": "gaussian",
+            "kernel_size": 3
+        },
+        "segmentation": {
+            "type": "otsu"
+        },
+        "morphology": {
+            "operation": "erosion",
+            "kernel_size": 3
+        }
+    },
+    "E08": {
+        "description": "Çoklu Seviye Segmentasyon: Orijinal Yoğunluk, 3x3 Gaussian Filtreleme, Multi-Otsu Eşikleme, 3x3 Erozyon",
+        "preprocessing": {
+            "mode": "original"
+        },
+        "filtering": {
+            "type": "gaussian",
+            "kernel_size": 3
+        },
+        "segmentation": {
+            "type": "multi_otsu"
+        },
+        "morphology": {
+            "operation": "erosion",
+            "kernel_size": 3
+        }
+    },
+    "E09": {
+        "description": "Adaptif Bölgesel Eşikleme: Orijinal Yoğunluk, 3x3 Gaussian Filtreleme, Adaptif Eşikleme, 3x3 Erozyon",
+        "preprocessing": {
+            "mode": "original"
+        },
+        "filtering": {
+            "type": "gaussian",
+            "kernel_size": 3
+        },
+        "segmentation": {
+            "type": "adaptive"
+        },
+        "morphology": {
+            "operation": "erosion",
+            "kernel_size": 3
+        }
+    },
+    "E10": {
+        "description": "Nesne İnceleme ve Temizleme: Orijinal Yoğunluk, 3x3 Gaussian Filtreleme, Sabit Otsu Eşikleme, 3x3 Açma (Opening)",
+        "preprocessing": {
+            "mode": "original"
+        },
+        "filtering": {
+            "type": "gaussian",
+            "kernel_size": 3
+        },
+        "segmentation": {
+            "type": "otsu"
+        },
+        "morphology": {
+            "operation": "opening",
+            "kernel_size": 3
+        }
+    },
+    "E11": {
+        "description": "Agresif Erozyon Uygulaması: Orijinal Yoğunluk, 3x3 Gaussian Filtreleme, Sabit Otsu Eşikleme, 5x5 Erozyon",
+        "preprocessing": {
+            "mode": "original"
+        },
+        "filtering": {
+            "type": "gaussian",
+            "kernel_size": 3
+        },
+        "segmentation": {
+            "type": "otsu"
+        },
+        "morphology": {
+            "operation": "erosion",
+            "kernel_size": 5
+        }
+    },
+    "E12": {
+        "description": "Gelişmiş Hücre Ayrıştırma: Orijinal Yoğunluk, 3x3 Gaussian Filtreleme, Sabit Otsu Eşikleme, Distance Transform Watershed Ayırma",
+        "preprocessing": {
+            "mode": "original"
+        },
+        "filtering": {
+            "type": "gaussian",
+            "kernel_size": 3
+        },
+        "segmentation": {
+            "type": "otsu"
+        },
+        "morphology": {
+            "operation": "watershed"
+        }
+    }
+}
